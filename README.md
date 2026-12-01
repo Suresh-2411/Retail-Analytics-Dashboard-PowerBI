@@ -26,7 +26,7 @@ The objective is to transform retail data into meaningful business insights, hel
 - Data Modeling
 - Data Visualization
 
-**📈 Dashboard Features**
+**Dashboard Features**
 
 - Sales Performance Analysis
 - Profitability Analysis
